@@ -311,7 +311,7 @@ h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); margin-bottom: 0.75rem; }
    Photos via Unsplash (free license), hot-linked through Unsplash's
    /photos/{id}/download endpoint:
    1. "Welder working with sparks flying in workshop"
-   2. "Welder bonding metal with welding device in workshop, lots of sparks"
+   2. "Welders working on a piece of metal with sparks"
    3. "A welder works, sparks fly against the sunset" */
 .photo-strip {
   display: grid;
@@ -328,7 +328,7 @@ h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); margin-bottom: 0.75rem; }
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
 }
 .photo-1 { background-image: url("https://unsplash.com/photos/LnOOWZk5cE8/download?force=true&w=900"); }
-.photo-2 { background-image: url("https://unsplash.com/photos/hR7Dgk60Qks/download?force=true&w=900"); }
+.photo-2 { background-image: url("https://unsplash.com/photos/EvLFiUYJAvg/download?force=true&w=900"); }
 .photo-3 { background-image: url("https://unsplash.com/photos/jcm9Qo8O7kw/download?force=true&w=900"); }
 
 /* ---------- About ---------- */
